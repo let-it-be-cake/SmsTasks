@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+option csharp_namespace = "SmsTask.gRPC.Protos";
+
+package sms;
+
+service MenuService {
+  rpc GetMenu (GetMenuRequest) returns (GetMenuResponse);
+  rpc SendOrder (SendOrderRequest) returns (SendOrderResponse);
+}
+
+message GetMenuRequest {
+  bool include_price = 1;
+}
+
+message MenuItem {
+  string id = 1;
+  string article = 2;
+  string name = 3;
+  int32 price = 4;
+  bool is_weighted = 5;
+  string full_path = 6;
+  repeated string barcodes = 7;
+}
+
+message GetMenuResponse {
+  repeated MenuItem menu_items = 1;
+}
+
+message OrderItem {
+  int64 id = 1;
+  string quantity = 2;
+}
+
+message SendOrderRequest {
+  string order_id = 1;
+  repeated OrderItem menu_items = 2;
+}
+
+message SendOrderResponse {
+  bool success = 1;
+}

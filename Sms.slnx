@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/server/">
+    <Project Path="server/Sms.Server/SmsTask.Server.csproj" />
+  </Folder>
+  <Folder Name="/task1/">
+    <Project Path="task1/src/part1/SmsTask.csproj" />
+    <Project Path="task1/src/part2/SmsTask.gRPC/SmsTask.gRPC.csproj" />
+    <Project Path="task1/src/part3/SmsTask.CLI/SmsTask.CLI.csproj" />
+  </Folder>
+  <Folder Name="/task2/">
+    <Project Path="task2/src/SmsTask.WPF/SmsTask.WPF.csproj" />
+  </Folder>
+</Solution>

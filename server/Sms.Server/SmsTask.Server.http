@@ -1,0 +1,6 @@
+@SmsTask.Server_HostAddress = http://localhost:5129
+
+GET {{SmsTask.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
